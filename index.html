@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: url(drone-aerial-shot-campus-sunset.jpg);
+            background-blend-mode: overlay;
+            background-color: rgba(0, 0, 0, 0.6);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            height: 100vh;
+
+
+        }
+
+        .div1 {
+            text-align: center;
+            padding: 130px 0;
+
+            h1 {
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                font-style: italic;
+                color: white;
+                font-size: 43px;
+                font-weight: 700;
+                padding-bottom: 40px;
+            }
+        }
+
+        #input1 {
+            width: 400px;
+            height: 50px;
+            border: 1px groove black;
+            border-radius: 7px;
+            font-size: 24px;
+            font-weight: 500;
+            padding: 10px 10px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+
+        }
+
+        button {
+            background-color: orangered;
+            padding: 15px 20px;
+            font-size: 18px;
+            font-weight: 700;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+        }
+
+        .div2 {
+             padding-bottom: 40px;
+        }
+        .div3{
+            padding-top: 40px;
+           text-align: center;;
+        }
+
+        #pTag {
+            padding: 10px 1opx;
+            font-size: 18px;
+            font-weight: 700;
+            color: rgb(24, 24, 24);
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            background-color: white;
+            width: 600px;
+            height: 30px;
+            border-radius: 7px;
+            margin: 0 0 0 340px;
+            
+           
+        }
+    </style>
+</head>
+
+<body>
+    <div class="div1">
+        <div class="div2">
+            <h1 class="firstword">Wordsensor app</h1>
+            <input type="text" id="input1">
+        </div>
+        <div>
+            <button onclick="Wordsensor()">Click me</button>
+        </div>
+        <div class="div3">
+            
+            <p id="pTag"> </p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
+
+<script>
+    let inputTag = document.getElementById('input1')
+
+    let paragraph = document.getElementById('pTag')
+
+    
+   let val = '*'
+let pTag = 'fuck'
+
+let sensoredText = val.repeat (pTag.length)
+console.log(sensoredText , pTag);
+
+    function Wordsensor() {
+        let inputvalue = inputTag.value
+
+        paragraph.innerHTML = inputvalue .toLowerCase(). replaceAll(pTag , sensoredText )
+        
+    }
+
+    // console.log(string.toUpperCase());
+
+    
+</script>
